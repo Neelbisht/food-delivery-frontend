@@ -1,0 +1,193 @@
+.about-page{
+    width:100%;
+   
+    
+    
+}
+
+.about-header{
+   text-align: center;
+
+}
+
+.about-header h1{
+    font-size : 2rem;
+    text-align: center;
+    color: black;
+    margin-top: 30px;
+
+
+}
+.about-header h1 span{
+    color: tomato;
+    line-height: 2;
+}
+
+.about-header p{
+    font-size: 1rem;
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;;
+}
+
+.about-images{
+display:flex;
+justify-content:center;
+gap: 25px;
+flex-wrap: wrap;
+    
+}
+.image img{
+    width:220px;
+    height: 300px;
+    object-fit: cover;
+    border-radius:10px;
+
+}
+h1{
+    text-align: center;
+    color: black;
+    margin-top:30px;
+    font-size: 2rem;
+}
+
+p{
+    text-align:center;
+    color: #666;
+    line-height:1.5;
+}
+
+.reviews-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top: 70px;
+}
+
+.review-card{
+    width: 280px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+
+}
+.review-card:hover {
+  transform: translateY(-8px);
+}
+
+.review-card img:first-child{
+    width:80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.review-card h3 {
+  margin: 15px 0 10px;
+}
+.review-card p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.review-card img:last-child {
+  width: 110px;
+  margin-bottom: 10px;
+}
+
+.our-mission{
+    width: 90%;
+    margin: 80px auto;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:50px;
+    flex-wrap: wrap;
+}
+.our-mission img{
+    width: 550px;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow:  0 8px 20px rgba(0, 0, 0, 0.15);
+}
+ 
+.mission-content{
+    flex: 1;
+    min-width: 300px;
+    height: 380px;
+   
+}
+.mission-content h1 {
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.mission-content h3 {
+    color: tomato;
+    font-size: 1.6rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.mission-content p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 16px;
+    text-align: left;
+    margin-bottom: 15px;
+}
+/* ================= Mobile ================= */
+
+@media (max-width: 768px) {
+
+    .our-mission {
+        flex-direction: column;
+        text-align: center;
+        margin: 60px auto;
+        gap: 30px;
+    }
+
+    .mission-content {
+        min-width: 100%;
+    }
+
+    .mission-content h1,.mission-content h3 {
+        text-align: center;
+    }
+
+    .mission-content p {
+        text-align: center;
+    }
+
+    .our-mission img {
+        max-width: 100%;
+    }
+
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width: 480px) { .our-mission {
+        width: 95%;
+        gap: 20px;
+    }
+
+    .mission-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .mission-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .mission-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
