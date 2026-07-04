@@ -1,7 +1,18 @@
+## 🛠 Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Context API
+
+---
 
 ## 🏗️ Project Architecture
 
-```
+```text
 food-delivery-frontend/
 │
 ├── public/                    # Static assets
@@ -35,6 +46,7 @@ food-delivery-frontend/
 ├── vite.config.js
 └── README.md
 ```
+
 ## 🧩 Architecture Overview
 
 - **React** is used for building the user interface.
@@ -43,3 +55,26 @@ food-delivery-frontend/
 - **Reusable Components** keep the UI modular and maintainable.
 - **Assets Folder** stores images, icons, and static data.
 - **Vite** provides fast development and optimized production builds.
+
+---
+
+## 💡 Challenges Faced
+
+- Built reusable React components.
+- Managed global state using Context API.
+- Designed a responsive layout.
+- Implemented category-based food filtering.
+- Organized the project using reusable folders.
+
+---
+
+## 🔮 Future Improvements
+
+- Backend integration
+- User Authentication
+- Payment Gateway integration
+- Search functionality
+- Order Tracking
+- Admin Dashboard
+- Wishlist feature
+- Online payment support
